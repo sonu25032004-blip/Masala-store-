@@ -1,0 +1,50 @@
+{
+  "id": "./?source=pwa",
+  "name": "MASALA STORE — Pure Spices, Better Taste",
+  "short_name": "Masala Store",
+  "description": "Pure Spices, Better Taste — Authentic Indian spices, blends, and combo packs with cart, wishlist, and checkout.",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#FFFBF5",
+  "theme_color": "#14532D",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["shopping", "food"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Spice Categories",
+      "short_name": "Categories",
+      "url": "./index.html#categories",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Shopping Cart",
+      "short_name": "Cart",
+      "url": "./index.html#cart",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

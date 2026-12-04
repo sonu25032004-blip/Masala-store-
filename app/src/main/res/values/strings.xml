@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Masala Store</string>
+    <string name="brand_title">MASALA STORE</string>
+    <string name="brand_tagline">Pure Spices, Better Taste</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_profile">Profile</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="browse_as_guest">Browse Spices Without Sign-In</string>
+    <string name="empty_cart_title">Your spice basket is empty</string>
+    <string name="empty_cart_subtitle">Add aromatic whole spices and freshly ground masalas to get started.</string>
+    <string name="offline_banner">You are offline. Live sync and checkout will resume when connected.</string>
+</resources>
